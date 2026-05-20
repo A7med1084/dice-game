@@ -95,10 +95,10 @@ hold.addEventListener("click", function () {
 });
 
 roll.addEventListener("click", function () {
+  roll.disabled = true;
   setTimeout(() => {
     roll.disabled = false;
   }, 700);
-  roll.disabled = true;
   rotate += 360;
   dice.style.transform = `rotate(${rotate}deg)`;
   diceNumber = Math.trunc(Math.random() * 6) + 1;
